@@ -21,7 +21,7 @@
       analytics pipeline) and server-to-server IAP receipt verification for iOS
       and Android.
     - >-
-      Lead code reviews with **AI-assisted tooling** — triaging diffs and
+      Led code reviews with **AI-assisted tooling** — triaging diffs and
       validating AI-generated code — enforcing idiomatic Rust/TypeScript
       patterns, security hygiene, and API reliability.
 - id: metacraft-intern

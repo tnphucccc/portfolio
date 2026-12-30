@@ -41,3 +41,9 @@
     - Claude Code
     - GitHub Copilot
     - Reviewing AI-generated code
+- id: spoken-languages
+  label: Spoken Languages
+  order: 6
+  items:
+    - English (IELTS 6.5)
+    - Vietnamese (Native)
